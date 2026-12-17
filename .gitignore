@@ -1,0 +1,9 @@
+# SolidWorks temp and backup files
+~$*
+*.SLDBAK
+*.swbak
+Backup of *
+
+# OS
+.DS_Store
+Thumbs.db
